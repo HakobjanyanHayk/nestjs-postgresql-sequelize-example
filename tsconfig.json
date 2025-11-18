@@ -1,0 +1,41 @@
+{
+  "compilerOptions": {
+    "module": "node16",
+    "declaration": true,
+    "removeComments": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "target": "es2021",
+    "sourceMap": true,
+    "outDir": "./dist",
+    "baseUrl": "./",
+    "incremental": true,
+    "skipLibCheck": true,
+    "strictNullChecks": false,
+    "noImplicitAny": false,
+    "strictBindCallApply": false,
+    "forceConsistentCasingInFileNames": false,
+    "noFallthroughCasesInSwitch": false,
+    "lib": [
+      "ES2021",
+      "esnext.string"
+    ],
+    "paths": {
+      "@Bull/*": ["src/bull/*"],
+      "@Config/*": ["src/config/*"],
+      "@Database/*": ["src/database/*"],
+      "@Decorators/*": ["src/decorators/*"],
+      "@Emitter/*": ["src/emitter/*"],
+      "@Filters/*": ["src/filters/*"],
+      "@Guards/*": ["src/guards/*"],
+      "@Interceptors/*": ["src/interceptors/*"],
+      "@Middlewares/*": ["src/middlewares/*"],
+      "@Modules/*": ["src/modules/*"],
+      "@SocketGateway/*": ["src/socket-gateway/*"],
+      "@Swagger/*": ["src/swagger/*"],
+      "@Utils/*": ["src/utils/*"],
+    },
+  }
+}
